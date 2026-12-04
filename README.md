@@ -1,17 +1,49 @@
-# simple_calculator_project
+# Simple Calculator (Flutter)
 
-A new Flutter project.
+A simple calculator app built with Flutter and Dart.
+This is a learning project, built step by step with a clean, class-based file structure.
 
+## Features
+
+- [x] Responsive layout that adapts to different phone sizes
+- [x] Reusable button widget
+- [x] State management with StatefulWidget and setState
+- [ ] Basic operations: addition, subtraction, multiplication, division
+- [ ] Clear, backspace, percentage and decimal support
+- [ ] Input length limit and result rounding
+
+## Project Structure
+
+lib/
+├── main.dart                      # App entry point
+├── constants/
+│   └── button_layout.dart         # Button labels and operators
+├── screens/
+│   └── calculator_screen.dart     # Main screen and state
+├── widgets/
+│   ├── display.dart               # Result display
+│   └── calc_button.dart           # Reusable calculator button
+└── logic/
+    └── calculator.dart            # Calculation logic (coming soon)
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Make sure [Flutter](https://docs.flutter.dev/get-started/install) is installed, then:
 
-A few resources to get you started if this is your first Flutter project:
+git clone <your-repository-url>
+cd simple_calculator_project
+flutter pub get
+flutter run
+If you use [FVM](https://fvm.app), run the same commands with the fvm prefix
+(for example fvm flutter run).
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## What I Learned
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Building layouts with Column, Row and Expanded
+- Avoiding widget overflow with FittedBox and SafeArea
+- Using collection for in Dart to build widgets from a list
+- Managing UI state with setState
+- Organizing code into separate files and classes
+
+## License
+
+This project is licensed under the MIT License.
