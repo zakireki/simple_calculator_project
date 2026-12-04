@@ -15,16 +15,16 @@ This is a learning project, built step by step with a clean, class-based file st
 ## Project Structure
 
 lib/
-|-- main.dart                    # App entry point
+|-- main.dart  
 |-- constants/
-|   -- button_layout.dart       # Button labels and operators
+|   -- button_layout.dart
 |-- screens/
-|   -- calculator_screen.dart   # Main screen and state
+|   -- calculator_screen.dart
 |-- widgets/
-|   |-- display.dart             # Result display
-|   -- calc_button.dart         # Reusable calculator button
+|   |-- display.dart
+|   -- calc_button.dart
 -- logic/
-    `-- calculator.dart          # Calculation logic (coming soon)
+    `-- calculator.dart
 ## Getting Started
 
 Make sure [Flutter](https://docs.flutter.dev/get-started/install) is installed, then:
