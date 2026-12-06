@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:simple_calculator_project/constants/button_layout.dart';
+import 'package:simple_calculator_project/logic/calculator.dart';
 import 'package:simple_calculator_project/widgets/calc_button.dart';
 import 'package:simple_calculator_project/widgets/display.dart';
 
@@ -11,17 +12,11 @@ class CalculatorScreen extends StatefulWidget {
 }
 
 class _CalculatorScreenState extends State<CalculatorScreen> {
-  String _display = '0';
+  final Calculator _calculator = Calculator();
 
   void _onButtonPressed(String label) {
     setState(() {
-      if (label == 'C') {
-        _display = '0';
-      } else if (_display == "0") {
-        _display = label;
-      } else {
-        _display += label;
-      }
+      _calculator.press(label);
     });
   }
 
@@ -32,7 +27,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
       body: SafeArea(
         child: Column(
           children: [
-            Expanded(flex: 2, child: Display(text: _display)),
+            Expanded(flex: 2, child: Display(text: _calculator.display)),
             for (final row in buttonRows)
               Expanded(
                 child: Row(
