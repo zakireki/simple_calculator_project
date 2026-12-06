@@ -15,21 +15,21 @@ This is a learning project, built step by step with a clean, class-based file st
 ## Project Structure
 
 lib/
-|-- main.dart  
+|-- main.dart                    # App entry point
 |-- constants/
-|   -- button_layout.dart
+|   -- button_layout.dart       # Button labels and operators
 |-- screens/
-|   -- calculator_screen.dart
+|   -- calculator_screen.dart   # Main screen and state
 |-- widgets/
-|   |-- display.dart
-|   -- calc_button.dart
+|   |-- display.dart             # Result display
+|   -- calc_button.dart         # Reusable calculator button
 -- logic/
-    `-- calculator.dart
+    `-- calculator.dart          # Calculation logic
 ## Getting Started
 
 Make sure [Flutter](https://docs.flutter.dev/get-started/install) is installed, then:
 
-git clone <your-repository-url>
+gh repo clone zakireki/simple_calculator_project
 cd simple_calculator_project
 flutter pub get
 flutter run
