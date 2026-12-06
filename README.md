@@ -7,8 +7,8 @@ This is a learning project, built step by step with a clean, class-based file st
 
 - [x] Responsive layout that adapts to different phone sizes
 - [x] Reusable button widget
-- [ ] State management with StatefulWidget and setState
-- [ ] Basic operations: addition, subtraction, multiplication, division
+- [x] State management with StatefulWidget and setState
+- [x] Basic operations: addition, subtraction, multiplication, division
 - [ ] Clear, backspace, percentage and decimal support
 - [ ] Input length limit and result rounding
 
