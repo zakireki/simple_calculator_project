@@ -1,76 +1,64 @@
-# To-Do List App
+# Simple Calculator (Flutter)
 
-A simple to-do list app built with Flutter while learning the framework.
+A simple calculator app built with Flutter and Dart.
+This is a learning project, built step by step with a clean, class-based file structure.
 
 ## Features
 
-- Add new tasks (empty tasks are rejected)
-- Two screens (add page and to-do page) with named routes
-- Mark tasks as done with a checkbox
-- Each task is a `Task` object, so its done state stays with it
-- Tasks are shared between screens through a single `ListTo` object
-
-## Screenshots
-
-_Add screenshots here (put the images in a `screenshots/` folder)._
-
-## Built With
-
-**Used:**
-
-- Flutter and Dart
-- Widgets: `Scaffold`, `AppBar`, `SafeArea`, `Column`, `SingleChildScrollView`, `TextField`, `CheckboxListTile`, `FloatingActionButton`, `ElevatedButton`
-- `StatefulWidget` and `setState` for state
-- `TextEditingController` to read the input
-- Named routes with `Navigator.pushNamed`
-- Classes (`Task`, `ListTo`) to separate data from UI
-- VS Code, Git and GitHub
-
-**Planned:**
-
-- [`shared_preferences`](https://pub.dev/packages/shared_preferences) to save tasks
-
-## Getting Started
-
-Requirements: [Flutter SDK](https://docs.flutter.dev/get-started/install)
-
-```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
-flutter pub get
-flutter run
-```
-
-If you use [FVM](https://fvm.app):
-
-```bash
-fvm install
-fvm flutter pub get
-fvm flutter run
-```
+- [x] Responsive layout that adapts to different phone sizes
+- [x] Reusable button widget
+- [x] State management with StatefulWidget and setState
+- [x] Basic operations: addition, subtraction, multiplication, division
+- [x] Clear button to reset the calculator
+- [ ] Backspace, percentage and decimal support
+- [ ] Input length limit and result rounding
 
 ## Project Structure
 
 ```
 lib/
-  main.dart               # app entry point and routes
-  models/
-    task.dart             # Task class (title + isDone)
-  services/
-    list_to.dart          # holds and manages the list of tasks
-  pages/
-    add_page.dart         # screen to add a task
-    to_do_page.dart       # screen that shows the tasks
-  widgets/
-    check_box.dart        # a single task row with a checkbox
+|-- main.dart                    # App entry point
+|-- constants/
+|   `-- button_layout.dart       # Button labels and operators
+|-- screens/
+|   `-- calculator_screen.dart   # Main screen and state
+|-- widgets/
+|   |-- display.dart             # Result display
+|   `-- calc_button.dart         # Reusable calculator button
+`-- logic/
+    `-- calculator.dart          # Calculation logic
 ```
 
-## Roadmap
+## Getting Started
 
-- [ ] Delete completed tasks
-- [ ] Save tasks with `shared_preferences`
-- [ ] Save the done state of each task
+Make sure [Flutter](https://docs.flutter.dev/get-started/install) is installed, then:
 
-## Author
+```bash
+gh repo clone zakireki/simple_calculator_project
+cd simple_calculator_project
+flutter pub get
+flutter run
+```
 
-Rekik Mohamed Zakaria
+If you use [FVM](https://fvm.app), run the same commands with the fvm prefix
+(for example `fvm flutter run`).
+
+## What I Did
+
+- Built the calculator layout with Column, Row and Expanded
+- Made the layout responsive using FittedBox and SafeArea
+- Created a reusable button widget (`CalcButton`) and built the buttons from a list
+- Managed the display and the current operation with setState
+- Split the code into constants, screens, widgets and logic
+- Added the four basic operations
+- Added a Clear button to reset the display and the current operation
+
+## What I Will Do
+
+- Add a backspace button to delete one digit at a time
+- Add percentage and decimal support
+- Limit the input length and round long results
+
+## License
+
+This project is licensed under the MIT License.
