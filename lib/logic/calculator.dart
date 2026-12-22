@@ -1,5 +1,5 @@
 class Calculator {
-  String display = '0';
+  String display = "0";
 
   double _firstOperand = 0;
   String? _operator;
@@ -29,6 +29,8 @@ class Calculator {
       _pressOperator(label);
     } else if (label == '=') {
       _pressEquals();
+    } else if (label == '⌫') {
+      _sub();
     }
   }
 
@@ -37,6 +39,17 @@ class Calculator {
     _firstOperand = 0;
     _operator = null;
     _startNewNumber = false;
+  }
+
+  void _sub() {
+    if (!_startNewNumber) {
+      display = display.length > 1
+          ? display.substring(0, display.length - 1)
+          : "0";
+    }
+    if (display == "0") {
+      _startNewNumber = true;
+    }
   }
 
   void _pressDigit(String label) {

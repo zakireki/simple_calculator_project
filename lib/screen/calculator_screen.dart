@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:simple_calculator_project/constants/button_layout.dart';
 import 'package:simple_calculator_project/logic/calculator.dart';
@@ -36,7 +37,10 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                       Expanded(
                         child: CalcButton(
                           label: label,
-                          onPressed: () => _onButtonPressed(label),
+                          onPressed: () {
+                            _onButtonPressed(label);
+                            HapticFeedback.vibrate();
+                          },
                         ),
                       ),
                   ],

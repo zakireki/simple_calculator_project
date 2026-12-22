@@ -15,13 +15,13 @@ class CalcButton extends StatelessWidget {
       child: ElevatedButton(
         style: ElevatedButton.styleFrom(
           backgroundColor: isOperator ? Colors.orange : Colors.grey[850],
-          foregroundColor: Colors.white,
+          foregroundColor: const Color.fromARGB(255, 240, 239, 239),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(20),
           ),
         ),
         onPressed: onPressed,
-        child: FittedBox(child: Text(label, style: TextStyle(fontSize: 28))),
+        child: FittedBox(child: Text(label, style: TextStyle(fontSize: 40))),
       ),
     );
   }
